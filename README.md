@@ -9,7 +9,6 @@ It is one page of plain HTML, CSS and JavaScript, with no build step. Open `inde
 | `index.html` | The whole page |
 | `preview.jpg` | The picture shown when the link is shared |
 | `thyra.jpg`, `stock-desk.jpg` | Screens shown by "See the real app" |
-| `voice-*.mp3` | The six voice clips in the PodCraft AI section |
 
 The opening shelf started from the free Shelf Hero design by [MotionSites](https://motionsites.ai).
 
